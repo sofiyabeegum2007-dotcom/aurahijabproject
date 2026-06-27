@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Aura Hijab - Premium, stylish, and colourful hijabs designed with luxurious fabrics. Experience premium shopping with fast estimated delivery.">
+    <title>Aura Hijab | Premium & Stylish Hijabs</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-mode">
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="header-logo">
+                <span class="logo-accent">Aura</span>Hijab
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#shop" class="nav-link">Shop</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#about" class="nav-link">About Us</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn theme-toggle" id="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="icon-btn cart-toggle" id="cart-toggle-btn" aria-label="Open Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav">
+        <button class="close-btn" id="close-mobile-nav" aria-label="Close Menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="mobile-nav-links">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#shop" class="mobile-link">Shop</a>
+            <a href="#features" class="mobile-link">Features</a>
+            <a href="#about" class="mobile-link">About Us</a>
+        </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Premium Hijab Collection</span>
+                    <h1 class="hero-title">Embrace Elegance In <span class="gradient-text">Every Shade</span></h1>
+                    <p class="hero-description">Discover our stylish, colourful, and premium quality hijabs crafted with
+                        lightweight, breathable modal, satin, and georgette fabrics. Experience comfort and grace
+                        tailored for every occasion.</p>
+                    <div class="hero-actions">
+                        <a href="#shop" class="btn btn-primary" id="hero-shop-btn">Explore Collection</a>
+                        <a href="#features" class="btn btn-secondary">Why Choose Us</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">10k+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Vibrant Colors</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Premium Fabrics</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <img src="hijab_terracotta.png" alt="Featured Terracotta Premium Hijab" class="hero-img"
+                            id="hero-main-img">
+                        <div class="hero-badge float-badge-1">
+                            <i class="fa-solid fa-sparkles"></i> 100% Breathable
+                        </div>
+                        <div class="hero-badge float-badge-2">
+                            <i class="fa-solid fa-star"></i> 4.9 Rated
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Crafted For Perfection</span>
+                    <h2 class="section-title">Designed For Your Comfort</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-terracotta">
+                            <i class="fa-solid fa-truck-fast"></i>
+                        </div>
+                        <h3 class="feature-title">Fast Shipping</h3>
+                        <p class="feature-text">Accurate delivery predictions at checkout. Express delivery in 2-3
+                            business days.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon bg-emerald">
+                            <i class="fa-solid fa-feather"></i>
+                        </div>
+                        <h3 class="feature-title">Ultra Lightweight</h3>
+                        <p class="feature-text">Made from premium, soft, breathable materials designed to stay
+                            comfortable all day.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon bg-rose">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <h3 class="feature-title">Vibrant Palettes</h3>
+                        <p class="feature-text">Curated stylish and colourful shades matching every outfit and season
+                            perfectly.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon bg-gold">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="feature-title">Premium Guarantee</h3>
+                        <p class="feature-text">If you are not 100% satisfied with the fabric texture, enjoy a
+                            hassle-free 30-day return policy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Shop Section -->
+        <section class="shop-section" id="shop">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">The Curated Edit</span>
+                    <h2 class="section-title">Our Premium Best Sellers</h2>
+
+                    <!-- Catalog Filters -->
+                    <div class="filters-container">
+                        <button class="filter-btn active" data-filter="all">All Fabrics</button>
+                        <button class="filter-btn" data-filter="modal">Premium Modal</button>
+                        <button class="filter-btn" data-filter="satin">Luxury Satin</button>
+                        <button class="filter-btn" data-filter="georgette">Soft Georgette</button>
+                        <button class="filter-btn" data-filter="jersey">Ribbed Jersey</button>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="products-container">
+                    <!-- Products will be dynamically populated/augmented by Javascript, 
+                         but we hardcode them for initial load and SEO -->
+
+                    <!-- Product 1 -->
+                    <article class="product-card" data-category="modal" id="prod-1">
+                        <div class="product-image-wrapper">
+                            <img src="hijab_terracotta.png" alt="Terracotta Dream Premium Modal Hijab"
+                                class="product-img">
+                            <span class="product-badge">Best Seller</span>
+                            <button class="quick-view-btn" data-id="1" aria-label="Quick view product">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i> 4.9 <span class="rating-count">(124 reviews)</span>
+                            </div>
+                            <h3 class="product-title">Terracotta Dream Hijab</h3>
+                            <p class="product-fabric">Premium Modal Fabric</p>
+                            <div class="product-meta">
+                                <span class="product-price">₹699</span>
+                                <button class="btn-add-to-cart" data-id="1" aria-label="Add to cart">
+                                    <i class="fa-solid fa-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 2 -->
+                    <article class="product-card" data-category="satin" id="prod-2">
+                        <div class="product-image-wrapper">
+                            <img src="hijab_emerald.png" alt="Emerald Glow Luxury Satin Hijab" class="product-img">
+                            <span class="product-badge bg-emerald">Trending</span>
+                            <button class="quick-view-btn" data-id="2" aria-label="Quick view product">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i> 4.8 <span class="rating-count">(98 reviews)</span>
+                            </div>
+                            <h3 class="product-title">Emerald Glow Hijab</h3>
+                            <p class="product-fabric">Luxury Satin Silk</p>
+                            <div class="product-meta">
+                                <span class="product-price">₹1199</span>
+                                <button class="btn-add-to-cart" data-id="2" aria-label="Add to cart">
+                                    <i class="fa-solid fa-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 3 -->
+                    <article class="product-card" data-category="georgette" id="prod-3">
+                        <div class="product-image-wrapper">
+                            <img src="hijab_rose.png" alt="Dusty Rose Soft Georgette Hijab" class="product-img">
+                            <span class="product-badge bg-rose">New</span>
+                            <button class="quick-view-btn" data-id="3" aria-label="Quick view product">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i> 4.7 <span class="rating-count">(86 reviews)</span>
+                            </div>
+                            <h3 class="product-title">Dusty Rose Hijab</h3>
+                            <p class="product-fabric">Soft Breathable Georgette</p>
+                            <div class="product-meta">
+                                <span class="product-price">₹499</span>
+                                <button class="btn-add-to-cart" data-id="3" aria-label="Add to cart">
+                                    <i class="fa-solid fa-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 4 -->
+                    <article class="product-card" data-category="jersey" id="prod-4">
+                        <div class="product-image-wrapper">
+                            <img src="hijab_lavender.png" alt="Lavender Haze Ribbed Jersey Hijab" class="product-img">
+                            <span class="product-badge bg-lavender">Comfort Fit</span>
+                            <button class="quick-view-btn" data-id="4" aria-label="Quick view product">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i> 4.9 <span class="rating-count">(153 reviews)</span>
+                            </div>
+                            <h3 class="product-title">Lavender Haze Hijab</h3>
+                            <p class="product-fabric">Ribbed Comfort Jersey</p>
+                            <div class="product-meta">
+                                <span class="product-price">₹399</span>
+                                <button class="btn-add-to-cart" data-id="4" aria-label="Add to cart">
+                                    <i class="fa-solid fa-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about-section" id="about">
+            <div class="container about-container">
+                <div class="about-visual">
+                    <div class="about-grid">
+                        <div class="grid-img-card g-1">
+                            <img src="hijab_emerald.png" alt="Elegant styling grid item 1">
+                        </div>
+                        <div class="grid-img-card g-2">
+                            <img src="hijab_rose.png" alt="Elegant styling grid item 2">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle">Our Philosophy</span>
+                    <h2 class="section-title">Modesty Combined With Contemporary Style</h2>
+                    <p class="about-description">At Aura Hijab, we believe that modesty is a form of power and style.
+                        Our mission is to provide high-quality hijabs that offer absolute comfort without compromising
+                        on style or elegance.</p>
+                    <p class="about-description">Each of our collections features vibrant color pigments, robust
+                        threading, breathable cotton/modal fibers, and smooth lightweight finishes to make you feel
+                        beautiful every single day.</p>
+                    <div class="about-features">
+                        <div class="about-f-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Sourced from ethical and organic suppliers.</span>
+                        </div>
+                        <div class="about-f-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Non-slip, durable, and low-maintenance fabrics.</span>
+                        </div>
+                        <div class="about-f-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Colors selected to suit all skin tones.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Slide-Out Shopping Cart Sidebar -->
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+        <div class="cart-drawer-content">
+            <div class="cart-header">
+                <h3>Shopping Bag (<span id="cart-drawer-count">0</span>)</h3>
+                <button class="close-btn" id="close-cart-btn" aria-label="Close Cart">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Dynamic Cart Items Container -->
+            <div class="cart-items-container" id="cart-items-list">
+                <!-- If Cart is empty -->
+                <div class="empty-cart-view" id="empty-cart-msg">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <p>Your shopping bag is empty.</p>
+                    <a href="#shop" class="btn btn-primary" id="back-to-shop-btn">Shop Our Best Sellers</a>
+                </div>
+            </div>
+
+            <!-- Cart Footer Summary -->
+            <div class="cart-footer" id="cart-footer">
+                <!-- Promo Code -->
+                <div class="promo-container">
+                    <input type="text" id="promo-input" placeholder="Promo Code (e.g. AURA10)"
+                        aria-label="Promo code input">
+                    <button class="btn btn-secondary" id="apply-promo-btn">Apply</button>
+                </div>
+                <div id="promo-status-msg" class="promo-msg"></div>
+
+                <!-- Subtotals -->
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">₹0</span>
+                </div>
+                <div class="summary-line discount-line hidden" id="discount-wrapper">
+                    <span>Discount (10%)</span>
+                    <span id="cart-discount">-₹0</span>
+                </div>
+                <div class="summary-line">
+                    <span>Estimated Shipping</span>
+                    <span class="shipping-status-txt" id="cart-shipping">Calculated at Checkout</span>
+                </div>
+                <div class="summary-line total-line">
+                    <span>Total</span>
+                    <span id="cart-total">₹0</span>
+                </div>
+
+                <button class="btn btn-primary btn-block" id="proceed-checkout-btn">
+                    Proceed to Checkout <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Full-Screen Checkout / Place Order Page -->
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="checkout-modal-content">
+            <button class="close-btn" id="close-checkout-btn" aria-label="Close Checkout">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="checkout-grid">
+
+                <!-- Billing / Shipping Form -->
+                <div class="checkout-form-section">
+                    <h2 class="checkout-section-title">Shipping & Order Placement</h2>
+                    <form id="checkout-shipping-form" novalidate>
+
+                        <!-- Customer Details -->
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="cust-name">Full Name *</label>
+                                <input type="text" id="cust-name" required placeholder="Enter full name"
+                                    aria-required="true">
+                                <span class="error-msg" id="name-error">Name is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-email">Email Address *</label>
+                                <input type="email" id="cust-email" required placeholder="name@example.com"
+                                    aria-required="true">
+                                <span class="error-msg" id="email-error">Enter a valid email address</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="cust-phone">Phone Number *</label>
+                                <input type="tel" id="cust-phone" required placeholder="e.g. +1 (555) 000-0000"
+                                    aria-required="true">
+                                <span class="error-msg" id="phone-error">Enter a valid phone number</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-pincode">Postal / Zip Code *</label>
+                                <input type="text" id="cust-pincode" required placeholder="e.g. 10001 or 600001"
+                                    aria-required="true">
+                                <span class="error-msg" id="pincode-error">Enter a valid zip code (5+ chars)</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cust-address">Delivery Address *</label>
+                            <textarea id="cust-address" rows="3" required
+                                placeholder="Street address, apartment, suite, city, state"
+                                aria-required="true"></textarea>
+                            <span class="error-msg" id="address-error">Address is required</span>
+                        </div>
+
+                        <!-- Dynamic Delivery Date Calculations -->
+                        <div class="delivery-shipping-options">
+                            <h3 class="form-sub-title">Select Shipping Speed</h3>
+                            <div class="shipping-options-grid">
+                                <!-- Standard Option -->
+                                <label class="shipping-card active" for="ship-standard">
+                                    <input type="radio" name="shipping-method" id="ship-standard" value="standard"
+                                        checked>
+                                    <div class="shipping-card-info">
+                                        <span class="ship-name">Standard Shipping (Free)</span>
+                                        <span class="ship-date-estimate" id="standard-estimate-date">Estimated:
+                                            Loading...</span>
+                                    </div>
+                                </label>
+                                <!-- Express Option -->
+                                <label class="shipping-card" for="ship-express">
+                                    <input type="radio" name="shipping-method" id="ship-express" value="express">
+                                    <div class="shipping-card-info">
+                                        <span class="ship-name">Express Delivery (+₹150)</span>
+                                        <span class="ship-date-estimate" id="express-estimate-date">Estimated:
+                                            Loading...</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Card Details Styling Mockup -->
+                        <div class="payment-section">
+                            <h3 class="form-sub-title">Card Details</h3>
+                            <div class="payment-card-visual" id="card-preview">
+                                <div class="card-logo">
+                                    <i class="fa-brands fa-cc-visa"></i>
+                                </div>
+                                <div class="card-number-view" id="card-number-preview">•••• •••• •••• ••••</div>
+                                <div class="card-footer-view">
+                                    <div class="card-holder-view" id="card-holder-preview">CARDHOLDER NAME</div>
+                                    <div class="card-expiry-view" id="card-expiry-preview">MM/YY</div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="card-num">Card Number *</label>
+                                <input type="text" id="card-num" required maxlength="19"
+                                    placeholder="4111 2222 3333 4444" aria-required="true">
+                                <span class="error-msg" id="card-error">Enter a valid 16-digit card number</span>
+                            </div>
+
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="card-exp">Expiration Date *</label>
+                                    <input type="text" id="card-exp" required placeholder="MM/YY" maxlength="5"
+                                        aria-required="true">
+                                    <span class="error-msg" id="exp-error">Use MM/YY format</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="card-cvv">CVV *</label>
+                                    <input type="password" id="card-cvv" required placeholder="123" maxlength="3"
+                                        aria-required="true">
+                                    <span class="error-msg" id="cvv-error">3 digits required</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block checkout-submit-btn"
+                            id="place-order-btn">
+                            Place Order & Pay <span id="checkout-total-btn-price">₹0</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Order Checkout Summary -->
+                <div class="checkout-summary-section">
+                    <h2 class="checkout-section-title font-playfair">Order Summary</h2>
+                    <div class="checkout-summary-items" id="checkout-summary-list">
+                        <!-- Loaded dynamically -->
+                    </div>
+                    <hr class="checkout-divider">
+                    <div class="summary-line">
+                        <span>Items Subtotal</span>
+                        <span id="checkout-subtotal">₹0</span>
+                    </div>
+                    <div class="summary-line discount-line hidden" id="checkout-discount-wrapper">
+                        <span>Promo Code Discount</span>
+                        <span id="checkout-discount">-₹0</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>Shipping Cost</span>
+                        <span id="checkout-shipping">₹0</span>
+                    </div>
+                    <div class="summary-line total-line checkout-grand-total">
+                        <span>Total Due</span>
+                        <span id="checkout-total">₹0</span>
+                    </div>
+
+                    <!-- Delivery Guarantee Badge -->
+                    <div class="delivery-badge-card">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <strong>Estimated Delivery Date</strong>
+                            <p id="checkout-estimated-date-summary">Estimated delivery: --</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div class="product-modal" id="quickview-modal">
+        <div class="product-modal-content">
+            <button class="close-btn" id="close-quickview-btn" aria-label="Close product quick view">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-grid" id="modal-product-detail">
+                <!-- Dynamically rendered by JS based on selected product -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Placement Success / Real-Time Tracking Page -->
+    <div class="success-screen" id="success-screen">
+        <div class="success-container">
+
+            <div class="success-header">
+                <div class="success-icon-badge">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h1 class="success-title">Order Placed Successfully!</h1>
+                <p class="success-subtitle">Thank you for shopping with Aura Hijab. Your order has been registered.</p>
+                <div class="order-id-badge">Order ID: <strong id="success-order-id">#AH-74928</strong></div>
+            </div>
+
+            <!-- Estimated Delivery Tracker -->
+            <div class="tracking-card">
+                <h3 class="tracking-card-title">Estimated Delivery</h3>
+                <div class="tracking-delivery-date" id="tracker-delivery-date">Thursday, July 2, 2026</div>
+
+                <!-- Countdown timer -->
+                <div class="countdown-timer" id="countdown-timer-container">
+                    <div class="countdown-unit">
+                        <span class="countdown-num" id="days-val">04</span>
+                        <span class="countdown-lbl">Days</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span class="countdown-num" id="hours-val">12</span>
+                        <span class="countdown-lbl">Hours</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span class="countdown-num" id="mins-val">42</span>
+                        <span class="countdown-lbl">Minutes</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span class="countdown-num" id="secs-val">18</span>
+                        <span class="countdown-lbl">Seconds</span>
+                    </div>
+                </div>
+
+                <!-- Progress Steps Bar -->
+                <div class="tracking-steps-container">
+                    <div class="tracking-progress-bar">
+                        <div class="tracking-progress-line" id="tracking-progress-fill" style="width: 25%;"></div>
+                    </div>
+                    <div class="step-nodes">
+                        <div class="step-node active" id="step-placed">
+                            <div class="node-circle"><i class="fa-solid fa-receipt"></i></div>
+                            <span class="node-label">Placed</span>
+                        </div>
+                        <div class="step-node" id="step-processing">
+                            <div class="node-circle"><i class="fa-solid fa-gears"></i></div>
+                            <span class="node-label">Processing</span>
+                        </div>
+                        <div class="step-node" id="step-shipped">
+                            <div class="node-circle"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                            <span class="node-label">In Transit</span>
+                        </div>
+                        <div class="step-node" id="step-delivered">
+                            <div class="node-circle"><i class="fa-solid fa-house-chimney-user"></i></div>
+                            <span class="node-label">Delivered</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tracking-status-info" id="tracking-status-detail-text">
+                    We are verifying your transaction and setting up your parcel for packing.
+                </div>
+            </div>
+
+            <!-- Receipt Summary -->
+            <div class="receipt-summary">
+                <h4 class="receipt-title">Delivery Details</h4>
+                <div class="receipt-details-grid">
+                    <div>
+                        <strong>Deliver To:</strong>
+                        <p id="success-cust-name">Sarah Connor</p>
+                    </div>
+                    <div>
+                        <strong>Shipping Address:</strong>
+                        <p id="success-cust-address">742 Evergreen Terrace, Springfield</p>
+                    </div>
+                    <div>
+                        <strong>Shipping Type:</strong>
+                        <p id="success-ship-method">Standard Shipping (Free)</p>
+                    </div>
+                    <div>
+                        <strong>Total Amount Paid:</strong>
+                        <p id="success-total-paid" class="accent-price">₹0</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="success-actions">
+                <button class="btn btn-primary" id="btn-print-receipt"><i class="fa-solid fa-print"></i> Print
+                    Invoice</button>
+                <button class="btn btn-secondary" id="btn-continue-shopping">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-info">
+                <h3 class="logo"><span class="logo-accent">Aura</span>Hijab</h3>
+                <p class="footer-desc">Premium quality hijabs designed to blend style, comfort, and modest aesthetics
+                    effortlessly.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-col">
+                <h4>Shop</h4>
+                <a href="#shop">All Hijabs</a>
+                <a href="#shop">Premium Modal</a>
+                <a href="#shop">Luxury Satin</a>
+                <a href="#shop">Soft Georgette</a>
+                <a href="#shop">Ribbed Jersey</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>Support</h4>
+                <a href="#features">Shipping Policy</a>
+                <a href="#features">30-Day Returns</a>
+                <a href="#about">FAQ</a>
+                <a href="#about">Contact Support</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to receive styling guides, new collection launches, and updates.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" placeholder="Your Email Address" required aria-label="Newsletter email input">
+                    <button type="submit" class="btn btn-primary" aria-label="Subscribe"><i
+                            class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Hijab. All Rights Reserved. Crafted with love & premium quality.</p>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
